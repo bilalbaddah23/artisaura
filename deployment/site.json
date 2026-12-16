@@ -2,6 +2,6 @@
   "name": "Artisaura",
   "slug": "artisaura",
   "iisName": "ArtisanArtisaura",
-  "domain": "artisaura.example.com",
+  "domain": "artisaura.duckdns.org",
   "previewPort": 6011
 }

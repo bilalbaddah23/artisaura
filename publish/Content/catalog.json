@@ -1,0 +1,50 @@
+{
+  "brand": "Artisaura",
+  "products": [
+    {
+      "title": "Candle Flower Heart \u2013 Artisaura",
+      "url": "https://madebynaturelb.com/shop/flower-hear-pcs-artisaura/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Flower-Heart-Artisaura1.jpeg",
+      "price": "6.00",
+      "file": "flower-hear-pcs-artisaura.jpeg"
+    },
+    {
+      "title": "Candle Heart Bubble \u2013 Artisaura",
+      "url": "https://madebynaturelb.com/shop/heart-bubble-pcs-artisaura/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Heart-Bubble-Artisaura1.jpeg",
+      "price": "6.00",
+      "file": "heart-bubble-pcs-artisaura.jpeg"
+    },
+    {
+      "title": "Candle Teddy Bear \u2013 Artisaura",
+      "url": "https://madebynaturelb.com/shop/teddy-bear-pcs-artisaura/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Teddy-Bear-Artisaura1.jpeg",
+      "price": "5.00",
+      "file": "teddy-bear-pcs-artisaura.jpeg"
+    },
+    {
+      "title": "Candle Cake \u2013 Artisaura",
+      "url": "https://madebynaturelb.com/shop/cake-pcs-artisaura/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Cake-Artisaura.jpeg",
+      "price": "6.00",
+      "file": "cake-pcs-artisaura.jpeg"
+    },
+    {
+      "title": "Candle Heart Martini \u2013 Artisaura",
+      "url": "https://madebynaturelb.com/shop/heart-martini-pcs-artisaura/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Heart-Martini-Artisaura.jpeg",
+      "price": "10.00",
+      "file": "heart-martini-pcs-artisaura.jpeg"
+    },
+    {
+      "title": "Candle Iced Love Latte (Jar) \u2013 Artisaura",
+      "url": "https://madebynaturelb.com/shop/iced-love-latte-pcs-artisaura/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Iced-Love-Latte-Jar-Artisaura.jpeg",
+      "price": "12.00",
+      "file": "iced-love-latte-pcs-artisaura.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=artisaura"
+}

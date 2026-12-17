@@ -1,50 +1,122 @@
 {
   "brand": "Artisaura",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=artisaura",
+  "category": "Candle studio",
+  "tagline": "A table set in wax",
+  "intro": "From a flower heart to an iced latte, explore familiar shapes recast as candles.",
+  "about": "Artisaura offers candles, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/flower-hear-pcs-artisaura.jpeg",
+  "story": "/images/heart-bubble-pcs-artisaura.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Candle Flower Heart \u2013 Artisaura",
-      "url": "https://madebynaturelb.com/shop/flower-hear-pcs-artisaura/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Flower-Heart-Artisaura1.jpeg",
-      "price": "6.00",
-      "file": "flower-hear-pcs-artisaura.jpeg"
+      "id": "candle-flower-heart",
+      "name": "Candle Flower Heart",
+      "collection": "Candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Flower Heart, from Artisaura. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/flower-hear-pcs-artisaura.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/flower-hear-pcs-artisaura/"
     },
     {
-      "title": "Candle Heart Bubble \u2013 Artisaura",
-      "url": "https://madebynaturelb.com/shop/heart-bubble-pcs-artisaura/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Heart-Bubble-Artisaura1.jpeg",
-      "price": "6.00",
-      "file": "heart-bubble-pcs-artisaura.jpeg"
+      "id": "candle-heart-bubble",
+      "name": "Candle Heart Bubble",
+      "collection": "Candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Heart Bubble, from Artisaura. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/heart-bubble-pcs-artisaura.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/heart-bubble-pcs-artisaura/"
     },
     {
-      "title": "Candle Teddy Bear \u2013 Artisaura",
-      "url": "https://madebynaturelb.com/shop/teddy-bear-pcs-artisaura/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Teddy-Bear-Artisaura1.jpeg",
-      "price": "5.00",
-      "file": "teddy-bear-pcs-artisaura.jpeg"
+      "id": "candle-teddy-bear",
+      "name": "Candle Teddy Bear",
+      "collection": "Candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Teddy Bear, from Artisaura. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/teddy-bear-pcs-artisaura.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/teddy-bear-pcs-artisaura/"
     },
     {
-      "title": "Candle Cake \u2013 Artisaura",
-      "url": "https://madebynaturelb.com/shop/cake-pcs-artisaura/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Cake-Artisaura.jpeg",
-      "price": "6.00",
-      "file": "cake-pcs-artisaura.jpeg"
+      "id": "candle-cake",
+      "name": "Candle Cake",
+      "collection": "Candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Cake, from Artisaura. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cake-pcs-artisaura.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cake-pcs-artisaura/"
     },
     {
-      "title": "Candle Heart Martini \u2013 Artisaura",
-      "url": "https://madebynaturelb.com/shop/heart-martini-pcs-artisaura/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Heart-Martini-Artisaura.jpeg",
-      "price": "10.00",
-      "file": "heart-martini-pcs-artisaura.jpeg"
+      "id": "candle-heart-martini",
+      "name": "Candle Heart Martini",
+      "collection": "Candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Heart Martini, from Artisaura. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 10.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/heart-martini-pcs-artisaura.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/heart-martini-pcs-artisaura/"
     },
     {
-      "title": "Candle Iced Love Latte (Jar) \u2013 Artisaura",
-      "url": "https://madebynaturelb.com/shop/iced-love-latte-pcs-artisaura/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Candle-Iced-Love-Latte-Jar-Artisaura.jpeg",
-      "price": "12.00",
-      "file": "iced-love-latte-pcs-artisaura.jpeg"
+      "id": "candle-iced-love-latte-jar",
+      "name": "Candle Iced Love Latte (Jar)",
+      "collection": "Candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Iced Love Latte (Jar), from Artisaura. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 12.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/iced-love-latte-pcs-artisaura.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/iced-love-latte-pcs-artisaura/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=artisaura"
+  "services": [],
+  "branches": []
 }
